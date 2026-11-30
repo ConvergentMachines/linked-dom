@@ -4,6 +4,9 @@
 [![bundle][bundle-src]][bundle-href]
 [![License][license-src]][license-href]
 
+> [!IMPORTANT]
+> 🚀 **OOHTML is transitioning from "@webqit/oohtml" to "@convergentmachines/linked-dom" on github, and to "@cvgt/linked-dom" on npm.**
+
 HTML lacks the component system, reactivity, and other paradigms that underpin modern UI development. OOHTML brings these capabilities to HTML and makes it possible to directly author user interfaces in HTML.
 
 OOHTML is _Object-Oriented HTML_. It is a semantic layer over standard HTML that adds new behaviours to the DOM — including reactivity and a declarative component system.
