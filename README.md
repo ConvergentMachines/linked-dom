@@ -5,7 +5,7 @@
 [![License][license-src]][license-href]
 
 > [!IMPORTANT]
-> 🚀 **OOHTML is transitioning from "@webqit/oohtml" to "@convergentmachines/linked-dom" on github, and to "@cvgt/linked-dom" on npm.**
+> 🚀 **OOHTML is transitioning from "@webqit/oohtml" to "@convergentmachines/linked-dom".**
 
 HTML lacks the component system, reactivity, and other paradigms that underpin modern UI development. OOHTML brings these capabilities to HTML and makes it possible to directly author user interfaces in HTML.
 
